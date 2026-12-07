@@ -3,7 +3,7 @@
 I'm Luke, a Product Leader.
 
 ## About me
-- I'm based in Oxfordshire
+- I'm based in Oxfordshire, UK
 - I work on products across logistics, leisure and sports
 - I'm interested in learning more about AI evals and how Product Management is evolving
 
