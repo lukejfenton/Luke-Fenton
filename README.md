@@ -1,14 +1,16 @@
-# Hello, Github
+# Luke Fenton - Product Leader
 
-I'm Luke, a Product Leader.
+I lead teams to deliver products that people actually want and will really pay for. Repeat Head of Product with track record in monetisation, growth and creation.
 
-## About me
-- I'm based in Oxfordshire, UK
-- I work on products across logistics, leisure and sports
-- I'm interested in learning more about AI evals and how Product Management is evolving
+## Currently exploring
 
-## My Goal
-I want to use Github to help me learn the full cycle of work so that I can improve conversations with other leaders, build and test quickly and deliver high-functioning value.
+- Toolkits for product teams to study and learn
+- Sports coach training applications
+
+## Currently reading
+
+- Range -David Epstein
+- Beyond Burnups - Nicolas Brown
 
 ## Connect with me
 https//:www.linkedin.com/in/lukefenton
